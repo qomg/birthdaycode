@@ -1,0 +1,26 @@
+Page({
+  data: {
+    result: null
+  },
+
+  onLoad() {
+    this.getBirthdayPassword("1994-07-16");
+  },
+
+  getBirthdayPassword(birthdate) {
+    wx.request({
+      url: "http://127.0.0.1:5000/api/birthday_password",
+      method: "GET",
+      data: {
+        birthdate
+      },
+      success: (res) => {
+        if (res.statusCode === 200) {
+          this.setData({
+            result: res.data
+          });
+        }
+      }
+    });
+  }
+});

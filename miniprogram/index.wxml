@@ -1,0 +1,18 @@
+<view class="card" wx:if="{{result}}">
+  <text class="title">{{result.zodiac_sign}} · 生日密码</text>
+
+  <text>星座日期：{{result.zodiac_dates}}</text>
+  <text>元素 / 主宰星：{{result.element}}象 ｜ {{result.ruling_planet}}</text>
+
+  <text>生日密码：{{result.life_path_number}}</text>
+  <text>核心性格：{{result.personality_traits.join(' · ')}}</text>
+  <text>潜在力量：{{result.power_strength}}</text>
+
+  <text>
+幸运颜色：{{result.lucky_elements.color}}
+幸运数字：{{result.lucky_elements.number}}
+幸运宝石：{{result.lucky_elements.gem}}
+  </text>
+
+  <text>近期提示：{{result.advice_preview}}</text>
+</view>
